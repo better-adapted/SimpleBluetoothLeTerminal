@@ -279,7 +279,8 @@ public class TerminalFragment extends Fragment implements ServiceConnection, Ser
         }
         buffer_str = buffer_temp.toString();
 
-        if(buffer_str.endsWith("]"))
+        //if(buffer_str.endsWith("]"))
+        if(buffer_str.endsWith("~"))
         {
             String replay ="{\"command\":\"MA_GET_MACHINE_STATUS\"}";
             send(replay);
